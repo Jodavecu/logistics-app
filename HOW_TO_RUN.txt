@@ -1,0 +1,14 @@
+# HOW TO RUN THE LOGISTICS APP
+
+1. Open your terminal (PowerShell).
+2. Make sure you are in the folder: `D:\Documentos\MPG\Summer Semester\POM`
+   (You can type `ls` to check, you should see `run_calculator.ps1`)
+
+3. Run this command:
+   .\run_calculator.ps1
+
+4. The app will open in your browser automatically.
+
+Note: If you get a red error regarding "security", run this command first:
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+Then try step 3 again.
